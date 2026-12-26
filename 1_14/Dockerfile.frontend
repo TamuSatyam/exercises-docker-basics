@@ -6,7 +6,7 @@ RUN curl -sL https://deb.nodesource.com/setup_16.x | bash && apt-get install -y 
 
 COPY 1_12 .
 
-ENV REACT_APP_BACKEND_URL=http://localhost:8000/api
+ENV REACT_APP_BACKEND_URL=http://localhost:8080
 
 RUN npm install
 RUN npm run build
