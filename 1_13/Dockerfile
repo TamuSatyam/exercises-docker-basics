@@ -1,9 +1,8 @@
-# use here COPY 1_13 .
 FROM golang:1.16
 
 WORKDIR /usr/src/app
 
-COPY 1_13 .
+COPY . .
 
 RUN go build
 
