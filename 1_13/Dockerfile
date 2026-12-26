@@ -1,8 +1,11 @@
+# use here COPY 1_13 .
 FROM golang:1.16
 
 WORKDIR /usr/src/app
 
-COPY . .
+COPY 1_13 .
+
+ENV REQUEST_ORIGIN=http://localhost:5001
 
 RUN go build
 
